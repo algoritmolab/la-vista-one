@@ -23,7 +23,7 @@ export default function Header({ session }) {
                 supabase.auth.signOut().catch((e) => console.error(e))
               }
             >
-              Sign out
+              Log out
             </button>
           </>
         )}
